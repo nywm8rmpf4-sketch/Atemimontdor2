@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Accueil | ATEMI Mont d'Or</title><meta content="ATEMI Mont d'Or" name="description"/>
+<link href="styles.css?v=91cead1c5aae" rel="stylesheet"/><link href="animations.css?v=64adad03b7eb" rel="stylesheet"/><link href="responsive.css?v=763878679ee6" rel="stylesheet"/>
+<style id="mobile-nav-critical">
+@media (max-width:900px){
+  .desktop-menu{display:none!important}
+  .mobile-menu-shell[hidden]{display:none!important}
+  .mobile-menu-shell{
+    display:block!important;
+    position:fixed!important;
+    inset:0!important;
+    z-index:99999!important;
+    height:var(--mobile-vh,100dvh)!important;
+    background:transparent!important;
+  }
+  .mobile-menu-backdrop{
+    position:absolute!important;
+    inset:0!important;
+    background:rgba(28,22,16,.42)!important;
+  }
+  .mobile-menu-panel{
+    display:block!important;
+    position:absolute!important;
+    transform:none!important;
+    opacity:1!important;
+    visibility:visible!important;
+    pointer-events:auto!important;
+    transition:none!important;
+    top:0!important;
+    right:0!important;
+    bottom:0!important;
+    width:min(100%,430px)!important;
+    height:var(--mobile-vh,100dvh)!important;
+    overflow:hidden!important;
+    background:#f8f1e6!important;
+    box-shadow:-18px 0 45px rgba(42,31,18,.22)!important;
+  }
+  .mobile-menu-level[hidden]{display:none!important}
+  .mobile-menu-level{
+    position:absolute!important;
+    transform:none!important;
+    opacity:1!important;
+    visibility:visible!important;
+    transition:none!important;
+    inset:0!important;
+    display:grid!important;
+    grid-template-rows:auto minmax(0,1fr)!important;
+    background:#f8f1e6!important;
+  }
+  .mobile-menu-header{
+    display:grid!important;
+    grid-template-columns:1fr auto!important;
+    align-items:center!important;
+    gap:12px!important;
+    min-height:76px!important;
+    padding:calc(12px + env(safe-area-inset-top)) 18px 12px!important;
+    border-bottom:1px solid rgba(90,70,45,.18)!important;
+    background:#f8f1e6!important;
+  }
+  .mobile-menu-header.has-back{
+    grid-template-columns:auto 1fr auto!important;
+  }
+  .mobile-menu-content{
+    min-height:0!important;
+    overflow-y:auto!important;
+    -webkit-overflow-scrolling:touch!important;
+    overscroll-behavior:contain!important;
+    padding:16px 18px calc(34px + env(safe-area-inset-bottom))!important;
+    background:#f8f1e6!important;
+  }
+  .mobile-menu-content>a,
+  .mobile-menu-section{
+    display:flex!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    width:100%!important;
+    min-height:54px!important;
+    padding:13px 14px!important;
+    margin:0 0 8px!important;
+    border:1px solid rgba(90,70,45,.18)!important;
+    border-radius:14px!important;
+    background:#fffaf1!important;
+    color:#33291f!important;
+    font:inherit!important;
+    font-size:1.05rem!important;
+    text-align:left!important;
+    text-decoration:none!important;
+    box-sizing:border-box!important;
+  }
+  .mobile-menu-actions{
+    display:grid!important;
+    gap:10px!important;
+    padding-top:12px!important;
+  }
+  .menu-toggle{
+    position:relative!important;
+    z-index:100000!important;
+  }
+  body.mobile-menu-open{overflow:hidden!important}
+}
+@media (min-width:901px){
+  .mobile-menu-shell{display:none!important}
+}
+</style>
+</head><body>
+<header class="site-header">
+<div class="container nav">
+<a aria-label="Accueil ATEMI Mont d’Or" class="brand" href="index.html">
+<img alt="Logo ATEMI Mont d'Or" src="logo-atemi.jpg?v=023b04f97af4"/>
+</a>
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Ouvrir le menu" class="menu-toggle">
+<span aria-hidden="true" class="menu-icon">☰</span>
+<span aria-hidden="true" class="menu-close-icon">×</span>
+</button>
+<nav aria-label="Navigation principale" class="menu desktop-menu">
+<a href="index.html">Accueil</a>
+<div class="menu-group">
+<a href="commencer.html">Découvrir</a>
+<div class="submenu">
+<a href="commencer.html">Commencer ici</a>
+<a href="disciplines.html">Les disciplines</a>
+<a href="fondements-pratique.html">Fondements de la pratique</a>
+<a href="equipe.html">L’équipe</a>
+<a href="notre-lignee.html">Notre lignée</a>
+<a href="temoignages.html">Témoignages</a>
+<a href="faq.html">Questions fréquentes</a>
+</div>
+</div>
+<div class="menu-group"><a href="horaires.html">Cours</a><div class="submenu"><a href="disciplines.html">Les disciplines</a><a href="horaires.html">Horaires</a><a href="commencer.html">Commencer / cours d’essai</a><a href="pre-inscription.html">Pré-inscription en ligne</a><a href="cotisations.html">Cotisations</a><a href="programme-pedagogique.html">Programme pédagogique</a><a href="passage-de-grades.html">Passages de grades</a></div></div><div class="menu-group"><a href="ateliers-stages.html">Ateliers &amp; stages</a><div class="submenu"><a href="ateliers-stages.html">Ateliers &amp; stages</a><a href="grands-rendez-vous-2026-2027.html">Grands rendez-vous</a><a href="pratique-estivale-2026.html">Pratique estivale</a><a href="interventions-entreprise.html">Interventions en entreprise</a></div></div>
+<div class="menu-group">
+<a href="dojo.html">Le dojo</a>
+<div class="submenu">
+<a href="dojo.html">Découvrir le dojo</a>
+<a href="galerie.html">Galerie photos &amp; vidéos</a>
+<a href="grades-formes-dojo.html">Gradés formés au dojo</a>
+<a href="membres-honoraires-bienfaiteurs.html">Membres honoraires &amp; bienfaiteurs</a>
+<a href="hymne-du-club.html">Hymne du club</a>
+<a href="actualites.html">Actualités</a>
+<a href="articles-presse.html">Revue de presse</a>
+<a href="contact.html">Accès &amp; contact</a>
+</div>
+</div>
+<div class="menu-group">
+<a href="lettres-professeurs.html">Ressources</a>
+<div class="submenu">
+<a href="lettres-professeurs.html">Bibliothèque des lettres</a>
+<a href="videos-youtube.html">Vidéos YouTube</a>
+<a href="lexique.html">Lexique</a>
+
+</div>
+</div>
+<div class="menu-group">
+<a href="association.html">Association</a>
+<div class="submenu">
+<a href="qui-sommes-nous.html">Qui sommes-nous ?</a>
+<a href="association.html#bureau">Bureau &amp; référents</a>
+<a href="association.html#reglement">Règlement intérieur</a>
+<a href="association.html#statuts">Statuts</a>
+<a href="jean-claude-guillot.html">Le fondateur</a>
+<a href="contact.html">Contact</a>
+</div>
+</div>
+<a class="nav-cta" href="commencer.html#essai">Essayer un cours</a>
+</nav>
+</div>
+<div aria-hidden="true" class="mobile-menu-shell" hidden="" id="mobile-menu">
+<div class="mobile-menu-backdrop" data-close-mobile-menu=""></div>
+<nav aria-label="Navigation mobile" class="mobile-menu-panel">
+<div aria-hidden="false" class="mobile-menu-level mobile-menu-root" data-level="root">
+<div class="mobile-menu-header">
+<strong>Menu</strong>
+<button aria-label="Fermer le menu" class="mobile-menu-close" data-close-mobile-menu="" type="button">×</button>
+</div>
+<div class="mobile-menu-content">
+<a class="mobile-home-link" href="index.html">Accueil</a>
+<button class="mobile-menu-section" data-open-level="discover" type="button">
+<span>Découvrir</span><span aria-hidden="true">›</span>
+</button>
+<button class="mobile-menu-section" data-open-level="courses" type="button"><span>Cours</span><span aria-hidden="true">›</span></button><button class="mobile-menu-section" data-open-level="workshops" type="button"><span>Ateliers &amp; stages</span><span aria-hidden="true">›</span></button>
+<button class="mobile-menu-section" data-open-level="dojo" type="button">
+<span>Le dojo</span><span aria-hidden="true">›</span>
+</button>
+<button class="mobile-menu-section" data-open-level="resources" type="button">
+<span>Ressources</span><span aria-hidden="true">›</span>
+</button>
+<button class="mobile-menu-section" data-open-level="association" type="button">
+<span>Association</span><span aria-hidden="true">›</span>
+</button>
+<div class="mobile-menu-actions">
+<a class="btn btn-primary" href="commencer.html#essai">Essayer un cours</a>
+<a class="btn btn-secondary" href="contact.html">Nous contacter</a>
+</div>
+</div>
+</div>
+<div aria-hidden="true" class="mobile-menu-level" data-level="discover" hidden="">
+<div class="mobile-menu-header has-back">
+<button class="mobile-menu-back" data-back-root="" type="button">← Retour</button>
+<strong>Découvrir</strong>
+<button aria-label="Fermer le menu" class="mobile-menu-close" data-close-mobile-menu="" type="button">×</button>
+</div>
+<div class="mobile-menu-content">
+<a href="commencer.html">Commencer ici</a>
+<a href="disciplines.html">Les disciplines</a>
+<a href="fondements-pratique.html">Fondements de la pratique</a>
+<a href="equipe.html">L’équipe</a>
+<a href="notre-lignee.html">Notre lignée</a>
+<a href="temoignages.html">Témoignages</a>
+<a href="faq.html">Questions fréquentes</a>
+</div>
+</div>
+<div aria-hidden="true" class="mobile-menu-level" data-level="courses" hidden=""><div class="mobile-menu-header has-back"><button class="mobile-menu-back" data-back-root="" type="button">← Retour</button><strong>Cours</strong><button aria-label="Fermer le menu" class="mobile-menu-close" data-close-mobile-menu="" type="button">×</button></div><div class="mobile-menu-content"><a href="disciplines.html">Les disciplines</a><a href="horaires.html">Horaires</a><a href="commencer.html">Commencer / cours d’essai</a><a href="pre-inscription.html">Pré-inscription en ligne</a><a href="cotisations.html">Cotisations</a><a href="programme-pedagogique.html">Programme pédagogique</a><a href="passage-de-grades.html">Passages de grades</a></div></div><div aria-hidden="true" class="mobile-menu-level" data-level="workshops" hidden=""><div class="mobile-menu-header has-back"><button class="mobile-menu-back" data-back-root="" type="button">← Retour</button><strong>Ateliers &amp; stages</strong><button aria-label="Fermer le menu" class="mobile-menu-close" data-close-mobile-menu="" type="button">×</button></div><div class="mobile-menu-content"><a href="ateliers-stages.html">Ateliers &amp; stages</a><a href="grands-rendez-vous-2026-2027.html">Grands rendez-vous</a><a href="pratique-estivale-2026.html">Pratique estivale</a><a href="interventions-entreprise.html">Interventions en entreprise</a></div></div>
+<div aria-hidden="true" class="mobile-menu-level" data-level="dojo" hidden="">
+<div class="mobile-menu-header has-back">
+<button class="mobile-menu-back" data-back-root="" type="button">← Retour</button>
+<strong>Le dojo</strong>
+<button aria-label="Fermer le menu" class="mobile-menu-close" data-close-mobile-menu="" type="button">×</button>
+</div>
+<div class="mobile-menu-content">
+<a href="dojo.html">Découvrir le dojo</a>
+<a href="galerie.html">Galerie photos &amp; vidéos</a>
+<a href="grades-formes-dojo.html">Gradés formés au dojo</a>
+<a href="membres-honoraires-bienfaiteurs.html">Membres honoraires &amp; bienfaiteurs</a>
+<a href="hymne-du-club.html">Hymne du club</a>
+<a href="actualites.html">Actualités</a>
+<a href="articles-presse.html">Revue de presse</a>
+<a href="contact.html">Accès &amp; contact</a>
+</div>
+</div>
+<div aria-hidden="true" class="mobile-menu-level" data-level="resources" hidden="">
+<div class="mobile-menu-header has-back">
+<button class="mobile-menu-back" data-back-root="" type="button">← Retour</button>
+<strong>Ressources</strong>
+<button aria-label="Fermer le menu" class="mobile-menu-close" data-close-mobile-menu="" type="button">×</button>
+</div>
+<div class="mobile-menu-content">
+<a href="lettres-professeurs.html">Bibliothèque des lettres</a>
+<a href="videos-youtube.html">Vidéos YouTube</a>
+<a href="lexique.html">Lexique</a>
+
+</div>
+</div>
+<div aria-hidden="true" class="mobile-menu-level" data-level="association" hidden="">
+<div class="mobile-menu-header has-back">
+<button class="mobile-menu-back" data-back-root="" type="button">← Retour</button>
+<strong>Association</strong>
+<button aria-label="Fermer le menu" class="mobile-menu-close" data-close-mobile-menu="" type="button">×</button>
+</div>
+<div class="mobile-menu-content">
+<a href="qui-sommes-nous.html">Qui sommes-nous ?</a>
+<a href="association.html#bureau">Bureau &amp; référents</a>
+<a href="association.html#reglement">Règlement intérieur</a>
+<a href="association.html#statuts">Statuts</a>
+<a href="jean-claude-guillot.html">Le fondateur</a>
+<a href="contact.html">Contact</a>
+</div>
+</div>
+</nav>
+</div>
+</header>
+<main>
+<section class="hero hero-v7"><div class="container hero-grid">
+<div>
+<span class="eyebrow">École d’arts internes depuis 1993</span>
+<h1>Respirer, ressentir, se construire.</h1>
+<p class="lead">Qi Gong Yang Sheng, Tai Chi Chuan et arts martiaux internes dans un dojo dédié à Saint-Germain-au-Mont-d’Or.</p>
+<div class="actions hero-actions">
+<a class="btn btn-primary" href="commencer.html">Découvrir les disciplines</a>
+<a class="btn btn-secondary btn-highlight" href="pre-inscription.html">Pré-inscription en ligne</a>
+<a class="btn btn-secondary" href="commencer.html#essai">Cours d’essai gratuit</a>
+<a class="btn btn-secondary" href="horaires.html">Voir les horaires</a>
+</div>
+<div class="stats"><div class="stat"><strong>1993</strong>création</div><div class="stat"><strong>3</strong>enseignants</div><div class="stat"><strong>7</strong>familles de pratiques</div></div>
+</div>
+<div class="hero-photo"><img alt="Salle du dojo ATEMI Mont d'Or" src="photo-2.jpg?v=05765f6c0b87"/></div>
+</div></section>
+<section class="section home-entrances">
+<div class="container">
+<div class="home-entry-grid">
+<a href="commencer.html"><span>Découvrir</span><strong>Quel cours choisir ?</strong><small>Un parcours simple pour votre première visite.</small></a>
+<a href="horaires.html"><span>Pratiquer</span><strong>Horaires 2026–2027</strong><small>Tous les cours, niveaux et enseignants.</small></a>
+<a href="lettres-professeurs.html"><span>Approfondir</span><strong>Bibliothèque ATEMI</strong><small>Lettres, philosophie et pédagogie.</small></a>
+</div>
+</div>
+</section>
+<section aria-labelledby="rentree-title" class="section season-home">
+<div class="container">
+<div class="season-panel">
+<div class="season-intro">
+<span class="eyebrow">Rentrée 2026–2027</span>
+<h2 id="rentree-title">Préparez votre rentrée au dojo</h2>
+<p class="lead">Pré-inscrivez-vous dès maintenant pour nous aider à préparer les groupes. La pré-inscription ne constitue pas un engagement définitif.</p>
+<a class="btn btn-primary" href="pre-inscription.html">Pré-inscription en ligne</a>
+</div>
+<div class="season-links">
+<a href="grands-rendez-vous-2026-2027.html"><span class="season-date">5 sept.</span><strong>Forum des associations</strong><small>Salle Maryse Bastié</small></a>
+<a href="grands-rendez-vous-2026-2027.html"><span class="season-date">14–30 sept.</span><strong>Portes ouvertes</strong><small>Essais pendant les cours adultes</small></a>
+<a href="horaires.html"><span aria-hidden="true" class="season-icon">◷</span><strong>Horaires</strong><small>Consulter le planning 2026–2027</small></a>
+<a href="cotisations.html"><span aria-hidden="true" class="season-icon">€</span><strong>Cotisations</strong><small>Voir les formules et tarifs</small></a>
+</div>
+</div>
+</div>
+</section>
+<section class="section alt"><div class="container">
+<div class="section-head"><span class="eyebrow">La pratique</span><h2>Un parcours progressif</h2><p class="lead">Bien-être, construction interne, transmission traditionnelle et approche martiale se répondent dans un même chemin pédagogique.</p></div>
+<div class="grid grid-3">
+<article class="card accent"><h3>Nei Gong &amp; Yang Sheng</h3><p>Posture, respiration, relâchement, perception et entretien du corps.</p></article>
+<article class="card accent"><h3>Tai Chi Chuan</h3><p>Formes traditionnelles, continuité, enracinement et transformation du geste.</p></article>
+<article class="card accent"><h3>Arts martiaux internes</h3><p>Xing Yi Quan, Bagua Zhang, Da Cheng Chuan, Tui Shou et applications.</p></article>
+</div>
+</div></section>
+<section class="section"><div class="container">
+<div class="section-head"><span class="eyebrow">Saison 2026–2027</span><h2>Reprise des cours</h2><p class="lead">Lundi 14 septembre 2026 à 10h00.</p></div>
+<div class="actions"><a class="btn btn-primary" href="horaires.html">Planning complet</a><a class="btn btn-secondary" href="contact.html">Nous contacter</a><a class="btn btn-secondary" href="ateliers-stages.html">Découvrir les ateliers et stages</a></div>
+</div></section>
+<section class="section">
+<div class="container">
+<div class="summer-feature">
+<img alt="Pratique estivale ATEMI Mont d'Or, été 2026" src="affiche-pratique-estivale-2026.jpg?v=8c84988a2306"/>
+<div>
+<span class="eyebrow">Actualité de l’été</span>
+<h2>Pratique estivale 2026</h2>
+<p class="lead">Cours gratuits tous les jeudis soir, de 19h00 à 20h15, au parc des Gorges d’Enfer à Saint-Germain-au-Mont-d’Or.</p>
+<p>Du jeudi 16 juillet au jeudi 10 septembre 2026. Les participants peuvent venir accompagnés.</p>
+<div class="actions">
+<a class="btn btn-primary" href="pratique-estivale-2026.html">Voir l’affiche</a>
+<a class="btn btn-secondary" href="actualites.html">Toutes les actualités</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section alt"><div class="container">
+<div class="section-head"><span class="eyebrow">Le dojo</span><h2>Un lieu de pratique et de transmission</h2></div>
+<div class="gallery">
+<figure><img alt="Pratique au dojo" src="photo-1.jpg?v=d2e04e2fa802"/></figure>
+<figure><img alt="Intérieur du dojo" src="photo-2.jpg?v=05765f6c0b87"/></figure>
+<figure><img alt="Extérieur du dojo" src="photo-3.jpg?v=c7a64559c246"/></figure>
+</div>
+</div></section>
+<section class="section alt" id="hymne-du-club">
+<div class="container">
+<div class="card accent">
+<span class="eyebrow">L’identité du club</span>
+<h2>ATEMI — Entre le ciel et la terre</h2>
+<p class="lead">Découvrez la chanson du club, inspirée par l’esprit d’ATEMI, la pratique des arts internes et le lien entre enracinement et élévation.</p>
+<audio controls="" preload="metadata" style="width:100%;margin-top:12px">
+<source src="atemi-entre-le-ciel-et-la-terre.mp3?v=07345919cf91" type="audio/mpeg"/>
+        Votre navigateur ne permet pas la lecture de ce fichier audio.
+      </audio>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer footer-v7">
+<div class="container footer-grid-v7">
+<div class="footer-brand">
+<img alt="ATEMI Mont d’Or" src="logo-atemi.jpg?v=023b04f97af4"/>
+<p>Arts, Techniques Énergétiques et Martiales Internes.</p>
+<a class="btn btn-primary" href="commencer.html#essai">Essayer un cours</a>
+</div>
+<div><h3>Cours</h3><a href="horaires.html">Horaires</a><a href="cotisations.html">Cotisations</a><a href="pre-inscription.html">Pré-inscription</a><a href="programme-pedagogique.html">Programme pédagogique</a></div>
+<div><h3>Ateliers &amp; stages</h3><a href="ateliers-stages.html">Ateliers &amp; stages</a><a href="grands-rendez-vous-2026-2027.html">Grands rendez-vous</a><a href="pratique-estivale-2026.html">Pratique estivale</a><a href="interventions-entreprise.html">Interventions en entreprise</a></div><div>
+<h3>Découvrir</h3>
+<a href="disciplines.html">Disciplines</a>
+<a href="equipe.html">L’équipe</a>
+<a href="lettres-professeurs.html">Bibliothèque</a>
+<a href="videos-youtube.html">Vidéos YouTube</a>
+</div>
+<div>
+<h3>Dojo &amp; contact</h3>
+<p>6, rue du Lavoir<br/>69650 Saint-Germain-au-Mont-d’Or</p>
+<a href="tel:+33478914550">04 78 91 45 50</a>
+<a href="mailto:atemimontdor@gmail.com">atemimontdor@gmail.com</a>
+<a href="contact.html">Plan d’accès</a>
+</div>
+</div>
+<div class="container footer-bottom">
+<span>ATEMI Mont d’Or · Association loi 1901</span>
+<a href="association.html">Statuts &amp; règlement</a>
+</div>
+<span class="site-version-footer">Version publique ATEMI v7.27 · build 20260806-174500</span>
+</footer>
+<div class="lightbox"><button aria-label="Fermer" class="close-lightbox">×</button><img alt=""/></div>
+<script src="menu.js?v=f30235587a39"></script><script src="gallery.js?v=4ec11ee3aa45"></script><script src="script.js?v=97f4d44bff2d"></script>
+<div class="site-build-badge" aria-label="Version du site">ATEMI v7.27 · 06/08/2026 17:45 · 20260806-174500</div>
+</body></html>

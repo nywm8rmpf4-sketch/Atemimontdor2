@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nywm8rmpf4-sketch.github.io/atemimontdor/sitemap.xml
